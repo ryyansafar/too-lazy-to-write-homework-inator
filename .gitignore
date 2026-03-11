@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+.next/
+out/
+build/
+dist/
+
+# Project Specific
+outputs/
+dataset/
+models/
+*.zip
+*.pdf
+*.png
+*.jpg
+*.webp
+
+# OS
+.DS_Store

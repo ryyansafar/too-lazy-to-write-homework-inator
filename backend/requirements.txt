@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pillow
+opencv-python
+matplotlib
+reportlab
+diffusers
+transformers
+accelerate
+torch
+numpy
+pydantic
+requests
